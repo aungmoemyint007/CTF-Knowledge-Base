@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kali WSL Python"
+  short_description: "Run commands in Kali WSL with your venv"
+  default_prompt: "Use $kali-wsl-python to run Python or shell commands in my Kali WSL environment."

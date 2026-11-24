@@ -1,0 +1,4 @@
+interface:
+  display_name: "IDA Reverse Debug Pipeline"
+  short_description: "Fast IDA MCP reversing with a load handshake"
+  default_prompt: "Use $rev-ida-debug to reverse this binary through IDA MCP."

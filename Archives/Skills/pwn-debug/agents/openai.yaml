@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pwn Debug Pipeline"
+  short_description: "Fast evidence-driven GDB crash debugging"
+  default_prompt: "Use $pwn-debug to reproduce and diagnose this pwn challenge crash."
