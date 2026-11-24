@@ -2,4 +2,6 @@
 
 Encoding, cipher identification, modular arithmetic and cryptographic assumptions.
 
-No verified entries yet. Use the knowledge entry template for new notes.
+## Challenge entries
+- [Nested Base64 — 30 layers](Nested-Base64-30-Layers.md): recursive strict Base64 decoding, stop conditions and round-trip checks. Prior local verification reported; scoreboard acceptance unknown.
+
