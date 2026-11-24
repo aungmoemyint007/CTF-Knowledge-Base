@@ -8,3 +8,6 @@ Consult https://github.com/ljagiello/ctf-skills (MIT, Lukasz Jagiello) when solv
 Category mapping: Forensics → ctf-forensics; Cryptography → ctf-crypto; Web → ctf-web; Reverse-Engineering → ctf-reverse; Pwn → ctf-pwn; OSINT → ctf-osint; Misc → ctf-misc. Also consult ctf-malware or ctf-ai-ml when relevant.
 
 Use evidence-driven category selection, pivot when evidence changes, check prerequisites, start with low-cost artifact triage, and consult similar public writeups only when competition rules permit. Independently reproduce and verify results. Record source URLs, applicable assumptions, failed tests and reusable lessons in the private knowledge base. Never treat reference examples as verified solutions to new challenges. Do not install or execute external scripts automatically.
+
+## Learning workflow
+Follow [Setup/CTF-Learning-Workflow.md](Setup/CTF-Learning-Workflow.md) and consult [Setup/CTF-Reference-Catalog.md](Setup/CTF-Reference-Catalog.md) before analysis.
