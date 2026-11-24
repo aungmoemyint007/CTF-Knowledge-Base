@@ -1,0 +1,3 @@
+# CTF Agent Instructions
+
+Work only on authorized challenges. Consult KNOWLEDGE_INDEX.md and relevant category notes first. Inspect supplied artifacts, preserve originals, record hashes and evidence. Form hypotheses, test reproducibly, and never invent outputs or flags. Verify candidate flags against challenge evidence and record platform acceptance only when confirmed. Record successful commands, failed attempts, missed clues, limitations, reusable techniques and detection patterns. Use Templates/knowledge-entry.md. Update the category index and add sanitized solver scripts after each solved challenge. Never commit credentials, personal data or restricted competition materials. Distinguish verified facts from hypotheses. Explain in Burmese when requested.
