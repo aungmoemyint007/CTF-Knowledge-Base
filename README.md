@@ -16,3 +16,7 @@ Private, version-controlled notes for authorized CTF challenges. Read [AGENTS.md
 Inspect artifacts → consult prior notes → test hypotheses → verify flags → document reusable lessons → update index.
 
 Use [knowledge entry template](Templates/knowledge-entry.md), [write-up template](Templates/writeup.md) and [Python solver starter](Solver-Scripts/solver_template.py). Keep credentials and restricted challenge materials out of Git. No verified challenge entries yet.
+
+## Advanced learning workflow
+- [Workflow and verification protocol](Setup/CTF-Learning-Workflow.md)
+- [Imported reference catalog](Setup/CTF-Reference-Catalog.md)
