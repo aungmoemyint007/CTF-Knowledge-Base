@@ -12,3 +12,6 @@ Add links to category entries after each solved challenge, including technique, 
 
 ## Imported reference lessons (not independently verified)
 See [reference catalog](Setup/CTF-Reference-Catalog.md) for six UIT Wisdoms category notes and source limitations. See [learning workflow](Setup/CTF-Learning-Workflow.md) for entry and verification rules.
+
+## Reported challenge solutions (not independently reproduced)
+- Forensics: [Message In A Bottle](Forensics/Message-In-A-Bottle.md) — audio spectrogram, Steghide, PNG blue-channel LSB; platform acceptance reported by source; originals unavailable.
