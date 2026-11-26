@@ -12,3 +12,6 @@ Add links to category entries after each solved challenge, including technique, 
 
 ## Imported reference lessons (not independently verified)
 See [reference catalog](Setup/CTF-Reference-Catalog.md) for six UIT Wisdoms category notes and source limitations. See [learning workflow](Setup/CTF-Learning-Workflow.md) for entry and verification rules.
+
+## Synthetic lab entries
+- [PNG chunk CRC integrity](Forensics/PNG-Chunk-CRC-Synthetic-Lab.md) — Forensics; local synthetic flag verified; no platform submission.
