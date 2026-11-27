@@ -1,0 +1,2 @@
+ # TracerPid-dependent validation
+Trace environment-derived XOR masks: this binary uses 0x5c when traced and zero otherwise. Prefer static extraction for normal execution semantics. Check intermediate FNV XOR before selecting validator. Map VA using section headers, not a fixed image-base subtraction. Previous conversation techniques reused; repository not independently retrieved. Saved wrapper not separately executed.
