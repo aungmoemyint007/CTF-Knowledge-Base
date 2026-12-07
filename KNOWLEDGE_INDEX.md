@@ -15,4 +15,4 @@ See [reference catalog](Setup/CTF-Reference-Catalog.md) for six UIT Wisdoms cate
 
 ## HVM sample investigations
 
-- [Spoiled run](Forensics/Spoiled-Run.md) · [Solver](Solver-Scripts/hvm_spoiled_run.py) · Three samples tested, personal case pending.
+- [Spoiled run](Forensics/Spoiled-Run.md) · [Solver](Solver-Scripts/hvm_spoiled_run.py) · Three samples tested, personal evidence verified.
