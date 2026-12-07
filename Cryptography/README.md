@@ -5,3 +5,4 @@ Encoding, cipher identification, modular arithmetic and cryptographic assumption
 ## Challenge entries
 - [Nested Base64 — 30 layers](Nested-Base64-30-Layers.md): recursive strict Base64 decoding, stop conditions and round-trip checks. Prior local verification reported; scoreboard acceptance unknown.
 - [Mixed Base32/Base64](Mixed-Base32-Base64.md): mixed encoding layers, strict decoding and round-trip verification.
+- [Vigenère known-plaintext recovery](Vigenere-Known-Plaintext-Valentines-Day.md): recover target key phases without the full period; verified by re-encryption.
