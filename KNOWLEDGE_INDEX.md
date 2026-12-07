@@ -3,6 +3,7 @@
 ## Evidence-verified challenge entries
 | Category | Challenge / Technique | Evidence status | Platform status | Solver |
 | --- | --- | --- | --- | --- |
+| Forensics | [Resurrection Bug](Forensics/Resurrection-Bug.md) | Verified Git blob | Unknown | [Python](Solver-Scripts/hvm_resurrection.py) |
 | Forensics | [CAN Bus — UDS/ISO-TP firmware, ZLIB, embedded ZIP](Forensics/CAN-Bus-UDS-Firmware-Recovery.md) | Evidence-verified from recovered firmware and supplied archive; complete CAN reassembly not independently reproduced | Not submitted / unknown | [Firmware verifier](Solver-Scripts/verify_can_firmware.py) |
 
 | Cryptography | [Nested Base64 — 30 layers](Cryptography/Nested-Base64-30-Layers.md) | Prior session reported local decoding and round-trip verification; re-run on original for independent confirmation | Not submitted / unknown | [Decoder](Solver-Scripts/solve_nested_base64.py) |
