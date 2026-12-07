@@ -8,6 +8,8 @@
 | Cryptography | [Nested Base64 — 30 layers](Cryptography/Nested-Base64-30-Layers.md) | Prior session reported local decoding and round-trip verification; re-run on original for independent confirmation | Not submitted / unknown | [Decoder](Solver-Scripts/solve_nested_base64.py) |
 | Cryptography | [Mixed Base32/Base64](Cryptography/Mixed-Base32-Base64.md) | Locally decoded and round-trip verified | Unknown | [Solver](Solver-Scripts/solve_mixed_base.py) |
 
+| Misc | [24-static-gates](Misc/24-Static-Gates.md) | Unique minimum route and local plaintext recovery verified | Unknown | [Solver](Solver-Scripts/static_gates_solver.py) |
+
 Add links to category entries after each solved challenge, including technique, prerequisites and verification status. Preserve existing entries and distinguish independently verified outcomes from reported methods.
 
 ## Imported reference lessons (not independently verified)
