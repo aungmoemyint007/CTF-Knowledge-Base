@@ -12,3 +12,7 @@ Add links to category entries after each solved challenge, including technique, 
 
 ## Imported reference lessons (not independently verified)
 See [reference catalog](Setup/CTF-Reference-Catalog.md) for six UIT Wisdoms category notes and source limitations. See [learning workflow](Setup/CTF-Learning-Workflow.md) for entry and verification rules.
+
+## HVM sample investigations
+
+- [Spoiled run](Forensics/Spoiled-Run.md) · [Solver](Solver-Scripts/hvm_spoiled_run.py) · Three samples tested, personal evidence verified.
