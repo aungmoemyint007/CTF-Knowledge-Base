@@ -8,6 +8,8 @@
 | Cryptography | [Nested Base64 — 30 layers](Cryptography/Nested-Base64-30-Layers.md) | Prior session reported local decoding and round-trip verification; re-run on original for independent confirmation | Not submitted / unknown | [Decoder](Solver-Scripts/solve_nested_base64.py) |
 | Cryptography | [Mixed Base32/Base64](Cryptography/Mixed-Base32-Base64.md) | Locally decoded and round-trip verified | Unknown | [Solver](Solver-Scripts/solve_mixed_base.py) |
 
+| Cryptography | [Five Brothers — RSA shared prime](Cryptography/Faulty-Archive.md#case-five-brothers-hvm) | Locally decrypted and re-encryption verified | Not submitted / unknown | [Solver](Solver-Scripts/five_brothers_solver.py) |
+
 Add links to category entries after each solved challenge, including technique, prerequisites and verification status. Preserve existing entries and distinguish independently verified outcomes from reported methods.
 
 ## Imported reference lessons (not independently verified)
