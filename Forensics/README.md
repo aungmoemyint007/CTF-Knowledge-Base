@@ -7,6 +7,6 @@ File signatures, metadata, carving, steganography, PCAP and memory analysis.
   
 Use [the knowledge entry template](../Templates/knowledge-entry.md) for new notes.
 
-## Sample investigations for spoiled-run
+## Spoiled run
 
-- [Correlate maintenance and alarm records](Spoiled-Run.md) (personal case pending)
+- [Correlate maintenance and alarm records](Spoiled-Run.md) (personal evidence verified)
