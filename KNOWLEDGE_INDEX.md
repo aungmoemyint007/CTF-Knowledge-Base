@@ -4,6 +4,7 @@
 | Category | Challenge / Technique | Evidence status | Platform status | Solver |
 | --- | --- | --- | --- | --- |
 | Forensics | [CAN Bus — UDS/ISO-TP firmware, ZLIB, embedded ZIP](Forensics/CAN-Bus-UDS-Firmware-Recovery.md) | Evidence-verified from recovered firmware and supplied archive; complete CAN reassembly not independently reproduced | Not submitted / unknown | [Firmware verifier](Solver-Scripts/verify_can_firmware.py) |
+| Forensics | [Audited Blend — decimal precision steganography](Forensics/Audited-Blend-Decimal-Precision.md) | Locally decoded and verified | Unknown | [Solver](Solver-Scripts/audited_blend_solver.py) |
 
 | Cryptography | [Nested Base64 — 30 layers](Cryptography/Nested-Base64-30-Layers.md) | Prior session reported local decoding and round-trip verification; re-run on original for independent confirmation | Not submitted / unknown | [Decoder](Solver-Scripts/solve_nested_base64.py) |
 | Cryptography | [Mixed Base32/Base64](Cryptography/Mixed-Base32-Base64.md) | Locally decoded and round-trip verified | Unknown | [Solver](Solver-Scripts/solve_mixed_base.py) |
