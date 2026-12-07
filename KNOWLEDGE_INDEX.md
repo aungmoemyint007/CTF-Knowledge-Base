@@ -8,6 +8,8 @@
 | Cryptography | [Nested Base64 — 30 layers](Cryptography/Nested-Base64-30-Layers.md) | Prior session reported local decoding and round-trip verification; re-run on original for independent confirmation | Not submitted / unknown | [Decoder](Solver-Scripts/solve_nested_base64.py) |
 | Cryptography | [Mixed Base32/Base64](Cryptography/Mixed-Base32-Base64.md) | Locally decoded and round-trip verified | Unknown | [Solver](Solver-Scripts/solve_mixed_base.py) |
 
+| Cryptography | [very-hot — close-prime RSA](Cryptography/Very-Hot-Close-Prime-RSA.md) | Locally factorized and re-encryption verified | Unknown | [Solver](Solver-Scripts/solve_very_hot.py) |
+
 Add links to category entries after each solved challenge, including technique, prerequisites and verification status. Preserve existing entries and distinguish independently verified outcomes from reported methods.
 
 ## Imported reference lessons (not independently verified)
