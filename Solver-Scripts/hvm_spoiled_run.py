@@ -27,8 +27,7 @@ def solve(path):
         for fmt in z.read('README.txt').decode().splitlines():
             if fmt.strip().startswith('HVM{'):
                 print('README:', fmt.strip())
-        print('README sample format:', f'HVM{{{cause}_{time.replace(":","")}_{dock}}}')
-        print('Prompt format:', f'HVM{{{cause}{dock}}}')
+        print('README format:', f'HVM{{{cause}_{time.replace(":","")}_{dock}}}')
 
 for path in sys.argv[1:]:
     solve(path)
