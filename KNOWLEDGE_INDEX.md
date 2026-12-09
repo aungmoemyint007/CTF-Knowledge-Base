@@ -13,3 +13,6 @@ Add links to category entries after each solved challenge, including technique, 
 
 ## Imported reference lessons (not independently verified)
 See [reference catalog](Setup/CTF-Reference-Catalog.md) for six UIT Wisdoms category notes and source limitations. See [learning workflow](Setup/CTF-Learning-Workflow.md) for entry and verification rules.
+
+## Unverified challenge candidates
+- OSINT: [CERT UP](OSINT/CERT-UP.md) — Certificate Transparency and DNS cross-check; reported observations, flag acceptance unknown.
