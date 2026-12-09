@@ -1,0 +1,2 @@
+# Custom VM reverse engineering
+Identify dispatcher, opcode handlers, stack effects and reachable success conditions. Recognize FNV-1a constants as clues, not proof. Compare decoy and real validation paths. Reverse byte arithmetic modulo 256 and XOR. Validate file offsets, bound reads and distinguish extraction from scoreboard verification. Prefer static analysis. Revised solver wrapper not independently tested.
