@@ -9,10 +9,18 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('artifact', type=Path)
     args = parser.parse_args()
-    data = args.artifact.read_bytes()
-    print('Size:', len(data))
-    print('SHA256:', hashlib.sha256(data).hexdigest())
-    print('Header:', data[:32].hex())
+    digest = hashlib.sha256()
+    size = 0
+    with args.artifact.open('rb') as stream:
+        header = stream.read(32)
+        digest.update(header)
+        size += len(header)
+        while chunk := stream.read(1024 * 1024):
+            digest.update(chunk)
+            size += len(chunk)
+    print('Size:', size)
+    print('SHA256:', digest.hexdigest())
+    print('Header:', header.hex())
     # Add challenge-specific analysis and verification here.
 
 
