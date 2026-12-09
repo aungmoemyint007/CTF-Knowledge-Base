@@ -12,5 +12,6 @@ print(data.decode())
 encoded = data
 for _ in range(3):
     encoded = base64.b64encode(encoded)
-assert base64.b32encode(encoded) == original
+if base64.b32encode(encoded) != original:
+    raise SystemExit('Round-trip verification failed')
 print('Round-trip verified')
