@@ -1,0 +1,2 @@
+ # Parent-child validation
+Trace fork, pipe transport and wait status to actual validator. Repeated XOR transport can cancel. Recognize (a OR b) minus (a AND b) as XOR. Evaluate intermediate FNV branch predicates before trusting xorshift decoys. Map VA to file offsets using section headers. Static equation verification is not scoreboard confirmation. Saved wrapper not separately executed. Previous conversation techniques reused; repository not independently retrieved.
