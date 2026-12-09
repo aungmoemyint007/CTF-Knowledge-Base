@@ -1,0 +1,2 @@
+# Signal-driven validation
+Trace signal registration and handler dispatch; validation may not appear in main. Compare equivalent handlers and invert byte arithmetic modulo 256. Map virtual addresses to file offsets using section headers. Check branch predicates precisely: FNV-like loops may compare the intermediate XOR rather than final multiplied hash. Validate every recovered byte and distinguish static verification from scoreboard acceptance. Do not execute unknown binaries merely to recover flags.
