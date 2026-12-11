@@ -8,6 +8,8 @@
 | Cryptography | [Mixed Base32/Base64](Cryptography/Mixed-Base32-Base64.md) | Locally decoded and round-trip verified | Unknown | [Solver](Solver-Scripts/solve_mixed_base.py) |
 | Cryptography | [LCG — multi-prime RSA](Cryptography/LCG-Multi-Prime-RSA.md) | Eight factors match N; ciphertext round-trip verified | Unknown | [Solver](Solver-Scripts/lcg_rsa_solver.py) |
 
+| Cryptography / Reverse Engineering | [niteCTF 2026 — Monolith](Cryptography/niteCTF-2026-Monolith.md) | 44/44 leaked nibbles matched; regenerated decompressed world identical; independently rerun | Not submitted / unknown | [Solver](Solver-Scripts/monolith_solver.py) |
+
 Add links to category entries after each solved challenge, including technique, prerequisites and verification status. Preserve existing entries and distinguish independently verified outcomes from reported methods.
 
 ## Imported reference lessons (not independently verified)
