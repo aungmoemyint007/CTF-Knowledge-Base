@@ -10,6 +10,8 @@
 
 | Cryptography / Reverse Engineering | [niteCTF 2026 — Monolith](Cryptography/niteCTF-2026-Monolith.md) | 44/44 leaked nibbles matched; regenerated decompressed world identical; independently rerun | Not submitted / unknown | [Solver](Solver-Scripts/monolith_solver.py) |
 
+| Misc | [24-static-gates](Misc/24-Static-Gates.md) | Unique minimum route and local plaintext recovery verified | Unknown | [Solver](Solver-Scripts/static_gates_solver.py) |
+
 Add links to category entries after each solved challenge, including technique, prerequisites and verification status. Preserve existing entries and distinguish independently verified outcomes from reported methods.
 
 ## Imported reference lessons (not independently verified)

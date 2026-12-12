@@ -2,4 +2,5 @@
 
 Unclassified puzzles, encodings and cross-category techniques.
 
-No verified entries yet. Use the knowledge entry template for new notes.
+## Challenge entries
+- [24-static-gates](24-Static-Gates.md): verdict-constrained Dijkstra and SHA-256 XOR decryption; locally verified.
